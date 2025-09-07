@@ -11,21 +11,28 @@ public class ClosedState implements State {
 
     @Override
     public String lockDoor() {
-        return "";
+        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
     }
 
     @Override
     public String closeDoor() {
-        return "";
+        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
     }
 
     @Override
     public String openDoor() {
-        return "";
+        aircraftDoor.setState(aircraftDoor.getOpenState());
+        return Messages.OPEN_STATE_MESSAGE;
     }
 
     @Override
     public String armDoor() {
-        return "";
+        aircraftDoor.setState(aircraftDoor.getArmedState());
+        return Messages.ARMED_STATE_MESSAGE;
+    }
+
+    @Override
+    public String toString() {
+        return Messages.CLOSED_STATE_MESSAGE;
     }
 }

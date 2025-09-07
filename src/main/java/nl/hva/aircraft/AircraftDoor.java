@@ -14,15 +14,15 @@ public class AircraftDoor {
     private final String id;
 
     public AircraftDoor(String id) {
-        openState = new OpenState();
-        closeState = new ClosedState();
-        lockedState = new LockedState();
-        armedState = new ArmedState();
-        slideDeployedState = new SlideDeployedState();
+        openState = new OpenState(this);
+        closeState = new ClosedState(this);
+        lockedState = new LockedState(this);
+        armedState = new ArmedState(this);
+        slideDeployedState = new SlideDeployedState(this);
 
         this.id = id;
     }
-    
+
     public String openDoor(){
         return this.state.openDoor();
     }

@@ -1,6 +1,14 @@
 package nl.hva.state;
 
+import nl.hva.aircraft.AircraftDoor;
+
 public class ClosedState implements State {
+    private AircraftDoor aircraftDoor;
+
+    public ClosedState(AircraftDoor aircraftDoor) {
+        this.aircraftDoor = aircraftDoor;
+    }
+
     @Override
     public String lockDoor() {
         return "";

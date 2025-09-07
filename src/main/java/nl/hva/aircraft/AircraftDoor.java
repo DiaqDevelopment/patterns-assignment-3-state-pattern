@@ -17,7 +17,7 @@ public class AircraftDoor {
         this.closeState = new ClosedState(this);
         this.lockedState = new LockedState(this);
         this.armedState = new ArmedState(this);
-        this.slideDeployedState = new SlideDeployedState(this);
+        this.slideDeployedState = new SlideDeployedState();
         this.state = this.openState;
 
         this.id = id;

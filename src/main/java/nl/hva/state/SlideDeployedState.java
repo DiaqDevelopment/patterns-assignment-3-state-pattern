@@ -1,31 +1,29 @@
 package nl.hva.state;
 
-import nl.hva.aircraft.AircraftDoor;
-
 public class SlideDeployedState implements State {
-    private AircraftDoor aircraftDoor;
-
-    public SlideDeployedState(AircraftDoor aircraftDoor) {
-        this.aircraftDoor = aircraftDoor;
-    }
 
     @Override
     public String lockDoor() {
-        return "";
+        return slideDeployed();
     }
 
     @Override
     public String closeDoor() {
-        return "";
+        return slideDeployed();
     }
 
     @Override
     public String openDoor() {
-        return "";
+        return slideDeployed();
     }
 
     @Override
     public String armDoor() {
-        return "";
+        return slideDeployed();
+    }
+
+    @Override
+    public String toString() {
+        return Messages.SLIDE_DEPLOYED;
     }
 }

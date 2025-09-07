@@ -3,7 +3,7 @@ package nl.hva.aircraft;
 import nl.hva.state.*;
 
 public class AircraftDoor {
-
+    State state;
     //TODO add fields as necessary
 
 
@@ -30,17 +30,27 @@ public class AircraftDoor {
     }
 
     void setState(State state) {
-
+        this.state = state;
     }
 
     public State getState() {
+        return this.state;
+    }
+    public State getOpenState() {
         return null;
     }
-    public State getOpenState(){return null;}
-    public State getClosedState(){ return null; }
-    public State getLockedState(){ return null; }
-    public State getArmedState() { return null; }
-    public State getDeployedState() { return null; }
+    public State getClosedState() {
+        return null;
+    }
+    public State getLockedState() {
+        return null;
+    }
+    public State getArmedState() {
+        return null;
+    }
+    public State getDeployedState() {
+        return null;
+    }
 
     public String toString() {
         StringBuilder status = new StringBuilder();

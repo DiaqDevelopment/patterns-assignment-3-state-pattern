@@ -16,7 +16,7 @@ public class DoorStateTest {
     @Test
     void initial_state_must_be_open(){
         assert(aircraftDoor1.getState() instanceof OpenState);
-        assertEquals ( Messages.OPEN_STATE_MESSAGE, aircraftDoor1.getState().toString());
+        assertEquals(aircraftDoor1.getOpenState(), aircraftDoor1.getState());
     }
 
     @Test

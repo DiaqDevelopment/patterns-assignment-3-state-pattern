@@ -3,7 +3,7 @@ package nl.hva.state;
 import nl.hva.aircraft.AircraftDoor;
 
 public class LockedState implements State {
-    private AircraftDoor aircraftDoor;
+    private final AircraftDoor aircraftDoor;
 
     public LockedState(AircraftDoor aircraftDoor) {
         this.aircraftDoor = aircraftDoor;
@@ -11,21 +11,27 @@ public class LockedState implements State {
 
     @Override
     public String lockDoor() {
-        return "";
+        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
     }
 
     @Override
     public String closeDoor() {
-        return "";
+        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
     }
 
     @Override
     public String openDoor() {
-        return "";
+        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
     }
 
     @Override
     public String armDoor() {
-        return "";
+        aircraftDoor.setState(aircraftDoor.getArmedState());
+        return Messages.ARMED_STATE_MESSAGE;
+    }
+
+    @Override
+    public String toString() {
+        return Messages.LOCKED_STATE_MESSAGE;
     }
 }

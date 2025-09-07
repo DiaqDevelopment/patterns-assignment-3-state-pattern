@@ -7,7 +7,7 @@ public interface State {
     String armDoor();
 
     default String slideDeployed() {
-        return Messages.DOOR_CANNOT_PERFORM_THIS_ACTION;
+        return Messages.DOOR_NEEDS_RESETTING;
     }
 
 }

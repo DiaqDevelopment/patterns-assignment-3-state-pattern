@@ -8,17 +8,17 @@ public class AircraftDoor {
     State lockedState;
     State armedState;
     State slideDeployedState;
-
     State state;
 
     private final String id;
 
     public AircraftDoor(String id) {
-        openState = new OpenState(this);
-        closeState = new ClosedState(this);
-        lockedState = new LockedState(this);
-        armedState = new ArmedState(this);
-        slideDeployedState = new SlideDeployedState(this);
+        this.openState = new OpenState(this);
+        this.closeState = new ClosedState(this);
+        this.lockedState = new LockedState(this);
+        this.armedState = new ArmedState(this);
+        this.slideDeployedState = new SlideDeployedState(this);
+        this.state = this.openState;
 
         this.id = id;
     }
@@ -36,7 +36,7 @@ public class AircraftDoor {
         return this.state.lockDoor();
     }
 
-    void setState(State state) {
+    public void setState(State state) {
         this.state = state;
     }
 

@@ -5,7 +5,7 @@ public class AircraftDoorDemo {
     public static void main (String[] args){
         Aircraft aircraft = new Aircraft("VC10");
 
-        //Normal flight
+        System.out.println("--- Normal ---");
         printState(aircraft);
         aircraft.getCabinDoor1().closeDoor();
         printState(aircraft);
@@ -20,7 +20,7 @@ public class AircraftDoorDemo {
         aircraft.getCabinDoor1().openDoor();
         printState(aircraft);
 
-        //Emergency
+        System.out.println("--- Emergency ---");
         printState(aircraft);
         aircraft.getCabinDoor1().closeDoor();
         printState(aircraft);
@@ -32,6 +32,7 @@ public class AircraftDoorDemo {
         printState(aircraft);
         aircraft.getCabinDoor1().openDoor();
         printState(aircraft);
+        System.out.println(aircraft.getCabinDoor1().closeDoor());
 
     }
     public static void printState(Aircraft aircraft){
